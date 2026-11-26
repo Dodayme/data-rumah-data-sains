@@ -1,0 +1,47 @@
+Item,Acuan,Hasil,Toleransi,Lulus
+Jumlah baris B,1007.0,1007.0,0.0,True
+Ukuran Menengah (kompak),489.0,489.0,0.0,True
+Harga rata-rata Menengah (kompak) (miliar),3.76,3.7592717557341513,0.01,True
+MAE Menengah (kompak) (miliar),0.97,0.9725041549669392,0.01,True
+Bias Menengah (kompak) (miliar),0.2,0.20240695844623363,0.01,True
+Ukuran Menengah-atas (besar),389.0,389.0,0.0,True
+Harga rata-rata Menengah-atas (besar) (miliar),7.65,7.647670951506427,0.01,True
+MAE Menengah-atas (besar) (miliar),1.9,1.8979041124556975,0.01,True
+Bias Menengah-atas (besar) (miliar),0.1,0.10123338466595985,0.01,True
+Ukuran Mewah (sangat luas),129.0,129.0,0.0,True
+Harga rata-rata Mewah (sangat luas) (miliar),21.85,21.85309302722481,0.01,True
+MAE Mewah (sangat luas) (miliar),6.44,6.443898956523878,0.01,True
+Bias Mewah (sangat luas) (miliar),-1.2,-1.1996785840249728,0.01,True
+Silhouette k=3,0.274,0.27413874270979766,0.001,True
+Silhouette k=2,0.502,0.5018429959080365,0.001,True
+Inertia k=2,3640.0,3640.0473907779906,1.0,True
+Inertia k=3,2915.0,2915.3496358004436,1.0,True
+Inertia k=4,2574.0,2573.9626120507223,1.0,True
+Intersep (juta),-897.0,-896.5610061860485,1.0,True
+Koefisien LB (juta),14.2,14.18834088374279,0.1,True
+VIF LB,2.7,2.6959754607669586,0.01,True
+Koefisien LT (juta),22.7,22.663588209998405,0.1,True
+VIF LT,2.41,2.4126870710823707,0.01,True
+Koefisien KT (juta),-420.8,-420.8298195862348,0.1,True
+VIF KT,1.93,1.9319881671523973,0.01,True
+Koefisien KM (juta),209.5,209.474045487142,0.1,True
+VIF KM,2.13,2.1310252122854614,0.01,True
+Koefisien GRS (juta),220.4,220.4199448586495,0.1,True
+VIF GRS,1.4,1.397342883153994,0.01,True
+p-value KM,0.096,0.09567455060746403,0.001,True
+p-value GRS,0.022,0.022212961070262247,0.001,True
+r2_train,0.764,0.7641643538771039,0.001,True
+r2_test,0.732,0.7316627517191348,0.001,True
+mae_test (miliar),1.85,1.8522836289379598,0.01,True
+rmse_test (miliar),3.34,3.3394375682010473,0.01,True
+R² CV lipatan 1,0.73,0.7316627517191348,0.01,True
+R² CV lipatan 2,0.69,0.6902256648644904,0.01,True
+R² CV lipatan 3,0.72,0.7182567874593381,0.01,True
+R² CV lipatan 4,0.84,0.8394046168581344,0.01,True
+R² CV lipatan 5,0.68,0.6783127835702567,0.01,True
+R² CV rata-rata,0.732,0.7315725208942709,0.01,True
+Korelasi LT dengan HARGA,0.84,0.8370453443140615,0.01,True
+Korelasi LB dengan HARGA,0.77,0.7696435078247825,0.01,True
+Korelasi GRS dengan HARGA,0.49,0.48943402485197474,0.01,True
+Korelasi KM dengan HARGA,0.4,0.39965363572745727,0.01,True
+Korelasi KT dengan HARGA,0.33,0.33146211183988006,0.01,True

@@ -1,0 +1,22 @@
+﻿[
+    {
+        "path":  "project/docs/PRD.md",
+        "sha256":  "7E20663AF89022F6168BAAB99A42B444A37B70762C5A53A280FAD681DA793CE4"
+    },
+    {
+        "path":  "project/docs/Laporan_Project_Data_Sains_BAB1-7.docx",
+        "sha256":  "17DB08D106521B8B06D33CEC583415CC2A5A13F9C2543ABC294B1B8FA451F9F2"
+    },
+    {
+        "path":  "project/data/raw/DATA_RUMAH.xlsx",
+        "sha256":  "246F4DDF4B33EE085DDB90B052690816597951F8C4EDE8A97DC55A33A9B542A3"
+    },
+    {
+        "path":  "project/data/raw/Data_Rumah_Cleaning_1010.xlsx",
+        "sha256":  "372EDC3C8CB43B4CD7F6646B0BFC0A9107401152056367C058C707E609FE8791"
+    },
+    {
+        "path":  "project/data/raw/Data_Rumah_C_Tanpa_Outlier.xlsx",
+        "sha256":  "BD1BE1EB666EEAC94C3DEE6CBE6F9320E3A1D31179E97C927E903C5B0EF17664"
+    }
+]

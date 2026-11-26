@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.deps/
+.wheelhouse/
+.pip-cache/
+.local/
+pytest-cache-files-*/

@@ -1,0 +1,47 @@
+Item,Acuan,Hasil,Toleransi,Lulus,Status,Metode pemeriksaan
+Jumlah baris B,1007.0,1007.0,0.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Ukuran Menengah (kompak),489.0,489.0,0.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Harga rata-rata Menengah (kompak) (miliar),3.76,3.7592717557341513,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+MAE Menengah (kompak) (miliar),0.97,0.9725041549669392,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Bias Menengah (kompak) (miliar),0.2,0.2024069584462336,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Ukuran Menengah-atas (besar),389.0,389.0,0.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Harga rata-rata Menengah-atas (besar) (miliar),7.65,7.647670951506427,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+MAE Menengah-atas (besar) (miliar),1.9,1.8979041124556972,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Bias Menengah-atas (besar) (miliar),0.1,0.1012333846659598,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Ukuran Mewah (sangat luas),129.0,129.0,0.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Harga rata-rata Mewah (sangat luas) (miliar),21.85,21.85309302722481,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+MAE Mewah (sangat luas) (miliar),6.44,6.443898956523878,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Bias Mewah (sangat luas) (miliar),-1.2,-1.1996785840249728,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Silhouette k=3,0.274,0.2741387427097976,0.001,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Silhouette k=2,0.502,0.5018429959080365,0.001,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Inertia k=2,3640.0,3640.04739077799,1.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Inertia k=3,2915.0,2915.349635800444,1.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Inertia k=4,2574.0,2573.9626120507223,1.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Intersep (juta),-897.0,-896.5610061860485,1.0,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Koefisien LB (juta),14.2,14.18834088374279,0.1,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+VIF LB,2.7,2.6959754607669586,0.01,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus VIF independen, seluruh dataset B; belum statsmodels"
+Koefisien LT (juta),22.7,22.663588209998405,0.1,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+VIF LT,2.41,2.41268707108237,0.01,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus VIF independen, seluruh dataset B; belum statsmodels"
+Koefisien KT (juta),-420.8,-420.8298195862348,0.1,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+VIF KT,1.93,1.9319881671523977,0.01,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus VIF independen, seluruh dataset B; belum statsmodels"
+Koefisien KM (juta),209.5,209.474045487142,0.1,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+VIF KM,2.13,2.1310252122854623,0.01,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus VIF independen, seluruh dataset B; belum statsmodels"
+Koefisien GRS (juta),220.4,220.4199448586495,0.1,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+VIF GRS,1.4,1.3973428831539936,0.01,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus VIF independen, seluruh dataset B; belum statsmodels"
+p-value KM,0.096,0.09567455060746581,0.001,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus OLS independen, 805 data latih; belum statsmodels"
+p-value GRS,0.022,0.02221296107026202,0.001,True,Cocok secara matematis; implementasi statsmodels belum diuji,"Rumus OLS independen, 805 data latih; belum statsmodels"
+r2_train,0.764,0.7641643538771039,0.001,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+r2_test,0.732,0.7316627517191348,0.001,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+mae_test (miliar),1.85,1.85228362893796,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+rmse_test (miliar),3.34,3.3394375682010478,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+R² CV lipatan 1,0.73,0.7316627517191348,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+R² CV lipatan 2,0.69,0.6902256648644904,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+R² CV lipatan 3,0.72,0.7182567874593381,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+R² CV lipatan 4,0.84,0.8394046168581344,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+R² CV lipatan 5,0.68,0.6783127835702567,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+R² CV rata-rata,0.732,0.7315725208942709,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Korelasi LT dengan HARGA,0.84,0.8370453443140615,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Korelasi LB dengan HARGA,0.77,0.7696435078247825,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Korelasi GRS dengan HARGA,0.49,0.4894340248519747,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Korelasi KM dengan HARGA,0.4,0.3996536357274572,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal
+Korelasi KT dengan HARGA,0.33,0.33146211183988,0.01,True,Cocok pada pemeriksaan awal,Pipeline sklearn; versi cache lokal

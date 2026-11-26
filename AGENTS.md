@@ -1,0 +1,6 @@
+﻿- Baca dokumen PRD ini sepenuhnya sebelum menulis kode.
+- Jangan menambah fitur, mengubah parameter model, atau mengganti keputusan cleaning di luar PRD.
+- Jangan memakai `HARGA_PER_M2_LT` sebagai fitur regresi.
+- Jangan memakai label cluster mentah scikit-learn di UI; selalu petakan ke nama segmen berdasarkan urutan rata-rata harga.
+- Bila angka hasil kode tidak cocok dengan Bagian 8, **jangan menyesuaikan angka**; periksa kembali pipeline lalu laporkan penyebabnya.
+- Bila ada instruksi yang tidak jelas atau butir Bagian 10 belum dikonfirmasi, tanyakan, jangan berasumsi.
